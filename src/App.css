@@ -1,0 +1,44 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4); /* orange-pink gradient */
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  color: #fff; /* white header text to contrast with colorful background */
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+input[type="text"] {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  background-color: #ff6f61; /* coral pink */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #ff3b2f; /* darker pink on hover */
+}
+
+button:disabled {
+  background-color: #aaa;
+  cursor: not-allowed;
+}
+
+ul li span {
+  font-size: 16px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #555;
+}
